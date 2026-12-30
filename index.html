@@ -15,9 +15,6 @@
         "url": "https://xiaoran-ma.github.io/",
         "email": "mailto:xiaoran-ma@link.cuhk.edu.hk",
         "image": "https://xiaoran-ma.github.io/photo/photo2.JPG",
-        "sameAs": [
-            "https://www.linkedin.com/in/xiaoran-ma-2b36082b9"
-        ],
         "affiliation": {
             "@type": "CollegeOrUniversity",
             "name": "The Chinese University of Hong Kong (CUHK) Business School",
@@ -97,12 +94,8 @@
                         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
                         Email
                     </a>
-                    <a href="https://www.linkedin.com/in/xiaoran-ma-2b36082b9" class="contact-btn" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                        LinkedIn
-                    </a>
                     <!-- CV download button -->
-                    <a href="xiaoran_resume.pdf" class="contact-btn" target="_blank" rel="noopener">
+                    <a href="CV_Xiaoran_Ma_202701.pdf" class="contact-btn" target="_blank" rel="noopener">
                         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
                         Download CV
                     </a>
@@ -143,7 +136,7 @@
                     <div class="about-highlight">
                         <div class="highlight-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
                         <h4>Research Projects</h4>
-                        <p>Under review at UTD24 journals including Management Science, Organization Science, and Journal of International Business Studies</p>
+                        <p>Two manuscripts have received major revision decisions from Management Science and the Journal of International Business Studies (both UTD24 journals).</p>
                     </div>
                     <div class="about-highlight">
                         <div class="highlight-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
@@ -245,7 +238,27 @@
                         </div>
                     </div>
                 </div>
-                <!-- Paper 2 (working paper) -->
+                <!-- Paper 2 (major revision) -->
+                <div class="paper-item featured-paper">
+                    <div class="paper-badge">Major Revision</div>
+                    <div class="paper-content">
+                        <p class="paper-authors">Han Jiang, Jiatao Li, <strong>Xiaoran Ma</strong>, and Jing Wu</p>
+                        <h3 class="paper-title">Fixing the Fixed Effects Specification in International Business Research: Review and Practical Recommendations</h3>
+                        <div class="paper-meta">
+                            <span class="paper-status status-ur">Major Revision</span>
+                            <span class="paper-journal">Journal of International Business Studies (UTD24)</span>
+                            <span class="paper-year">2026</span>
+                        </div>
+                        <div class="paper-abstract-toggle" onclick="toggleAbstract(this)">
+                            <span class="toggle-text">Show Abstract</span>
+                            <svg class="toggle-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                        </div>
+                        <div class="paper-abstract">
+                            <p>Fixed effects models are widely used in international business (IB) research, yet their specification often receives limited justification and validation. Our review of 1,491 empirical articles published in the <em>Journal of International Business Studies</em> between 2000 and 2025 documents substantial inconsistencies in fixed effects specifications and limited attention to high-dimensional fixed effects. We explain how specification choices determine both the unobserved heterogeneity absorbed by a model and the variation underlying its estimates, shaping the reliability and theoretical interpretation of empirical findings. Using semi-synthetic simulations grounded in U.S. firms&rsquo; export data, we compare 15 specifications across 13 scenarios of unobserved heterogeneity. The results show that omitting relevant high-dimensional fixed effects can substantially increase estimation variability and undermine confidence interval coverage even under randomized treatment assignment. Adding further fixed effects, however, can absorb identifying variation and reduce statistical power without improving overall estimation performance. Drawing on these findings, we develop a three-step roadmap for selecting theoretically justified fixed effects, validating their empirical adequacy, and interpreting the estimates they produce. This roadmap helps IB scholars align empirical specifications with theoretical questions and make the evidentiary boundaries of their findings explicit.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paper 3 (working paper) -->
                 <div class="paper-item featured-paper">
                     <div class="paper-badge">Working Paper</div>
                     <div class="paper-content">
@@ -262,26 +275,6 @@
                         </div>
                         <div class="paper-abstract">
                             <p>A central challenge in strategic management research lies in rigorously identifying the causal links between contextual factors and firms&rsquo; strategic decisions. Observational studies are inherently constrained by the absence of credible counterfactuals, while conventional experimental approaches trade off between realism, scalability, and control. This study proposes a scalable experimental framework that leverages large language models (LLMs) as simulated corporate executives to address these limitations. The framework endows LLM agents with firm-specific contextual profiles and elicits strategic decisions that approximate those of actual firms. Since the same agent generates decisions under both the baseline condition and the treatment condition with an exogenous shock, the within-agent difference directly mirrors the average treatment effect on the treated (ATT) logic from the potential outcome framework, thereby circumventing the non-random assignment of contextual factors that challenges observational designs. We validate this framework through two experiments, on R&amp;D investment and facility allocation decisions respectively, each employing a multi-step design: corroborating the convergence between LLM-simulated and actual firm decisions to establish face validity, introducing an exogenous shock to identify the within-agent treatment effect, and benchmarking the LLM-identified treatment effect against real-world difference-in-differences estimates. Across both experiments, the LLM-identified treatment effects converge with real-world evidence identified via quasi-experimental designs, providing external validation for the framework. These results establish the generalizability of the framework across distinct strategic contexts and demonstrate that LLM-based experimental simulations can serve as credible, scalable, and cost-effective instruments for investigating the cause-and-effect links underlying firms&rsquo; strategic decision making.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Paper 3 (under review) -->
-                <div class="paper-item featured-paper">
-                    <div class="paper-badge">Under Review</div>
-                    <div class="paper-content">
-                        <p class="paper-authors">Han Jiang, Jiatao Li, <strong>Xiaoran Ma</strong>, and Jing Wu</p>
-                        <h3 class="paper-title">Fixing the Fixed Effects Specification in International Business Research: Review and Practical Recommendations</h3>
-                        <div class="paper-meta">
-                            <span class="paper-status status-ur">Under Review</span>
-                            <span class="paper-journal">Journal of International Business Studies (UTD24)</span>
-                            <span class="paper-year">2026</span>
-                        </div>
-                        <div class="paper-abstract-toggle" onclick="toggleAbstract(this)">
-                            <span class="toggle-text">Show Abstract</span>
-                            <svg class="toggle-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-                        </div>
-                        <div class="paper-abstract">
-                            <p>Fixed effects models are widely used in international business (IB) research, yet their specification often receives limited justification and validation. Our review of 1,491 empirical articles published in the <em>Journal of International Business Studies</em> between 2000 and 2025 documents substantial inconsistencies in fixed effects specifications and limited attention to high-dimensional fixed effects. We explain how specification choices determine both the unobserved heterogeneity absorbed by a model and the variation underlying its estimates, shaping the reliability and theoretical interpretation of empirical findings. Using semi-synthetic simulations grounded in U.S. firms&rsquo; export data, we compare 15 specifications across 13 scenarios of unobserved heterogeneity. The results show that omitting relevant high-dimensional fixed effects can substantially increase estimation variability and undermine confidence interval coverage even under randomized treatment assignment. Adding further fixed effects, however, can absorb identifying variation and reduce statistical power without improving overall estimation performance. Drawing on these findings, we develop a three-step roadmap for selecting theoretically justified fixed effects, validating their empirical adequacy, and interpreting the estimates they produce. This roadmap helps IB scholars align empirical specifications with theoretical questions and make the evidentiary boundaries of their findings explicit.</p>
                         </div>
                     </div>
                 </div>
@@ -310,7 +303,7 @@
                     <div class="paper-badge">Working Paper</div>
                     <div class="paper-content">
                         <p class="paper-authors"><strong>Xiaoran Ma</strong>, Brian Jacobs, Vinod Singhal, and Jing Wu</p>
-                        <h3 class="paper-title">National Security and Supply Chain Disruptions: Stock Market Reaction to the October 2022 US Export Restrictions of Semiconductor Technology to China</h3>
+                        <h3 class="paper-title">Stock Market Reaction to the October 2022 US Export Restrictions of Semiconductor Technology to China</h3>
                         <div class="paper-meta">
                             <span class="paper-status status-wp">Working Paper</span>
                             <span class="paper-year">2026</span>
